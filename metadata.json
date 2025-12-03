@@ -1,0 +1,5 @@
+{
+  "name": "CleanData AI Agent",
+  "description": "An intelligent agent for data analytics, automated cleanup, and insight generation using Gemini.",
+  "requestFramePermissions": []
+}
